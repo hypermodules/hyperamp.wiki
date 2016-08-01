@@ -1,0 +1,4 @@
+- https://discuss.atom.io/t/electron-based-audio-player-playa/19472
+- https://github.com/moonwave99/playa
+- https://github.com/ordinarygithubuser/deskop-mp3-player
+- https://github.com/KeitIG/museeks/blob/master/package.json
