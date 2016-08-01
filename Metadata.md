@@ -1,0 +1,2 @@
+- http://id3.org
+- https://en.wikipedia.org/wiki/ID3
