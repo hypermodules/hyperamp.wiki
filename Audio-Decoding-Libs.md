@@ -1,0 +1,7 @@
+- https://github.com/TooTallNate/node-lame
+- https://github.com/TooTallNate/node-vorbis
+- https://github.com/audiocogs
+- https://github.com/andrewrk/node-groove
+- https://ffmpeg.org/
+- https://wiki.videolan.org/LibVLC/
+- https://github.com/RSATom/WebChimera.js
