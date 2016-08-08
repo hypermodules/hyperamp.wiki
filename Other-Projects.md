@@ -2,3 +2,4 @@
 - https://github.com/moonwave99/playa
 - https://github.com/ordinarygithubuser/deskop-mp3-player
 - https://github.com/KeitIG/museeks/blob/master/package.json
+- https://github.com/pfrazee/beaker
