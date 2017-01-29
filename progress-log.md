@@ -7,4 +7,4 @@ A few points of concern:
 - The metadata library is good, but not great.  It comes along with artwork which slows things down like crazy.  Maybe investigate how to turn that off.
 - Leveldb is a massive yack shave for what should be a fairly conventional process of sorting things according to row properties.  I've started reading about SQLite via http://shop.oreilly.com/product/9780596521196.do and http://www.informit.com/store/effective-sql-61-specific-ways-to-write-better-sql-9780134578897
 
->BAC
+-BAC
