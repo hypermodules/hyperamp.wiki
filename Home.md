@@ -8,6 +8,8 @@
 
 Basically, pulling the goals back even further to just get the foundation of a music player in place.
 
+-BAC
+
 ## 2017-02-05
 
 Fixed a few bugs in leveldb indexing, but the more I read about SQLite the more I realize how this problem is a perfect fit for a relational database.  The only issue is the ability to replicate stats and edits across computers and the lack of conflict resolution.  SQLite isn't good for that, so that puts a serious limitation on making the entire SQLite database a 'secondary' view into the underlying metadata extracted from the files.  It would be cool to have stats synced across systems as well.  Syncing is a super hard problem.
@@ -20,6 +22,8 @@ Next steps:
 - Investigate dom-recycling table libraries
 - Start developing a relational database workflow
 - Brainstorm an async worker queue and UI to indicate what its doing.
+
+-BAC
 
 ## 2017-01-29 
 
