@@ -1,3 +1,13 @@
+## 2017-02-16
+
+- Added some spectron tests
+- Moved over a few tweaks from the music library experiments from the last couple weeks
+- Got rid of const in favor of var
+- Set up a new milestone https://github.com/hypermodules/hyperamp/milestone/1
+- Added some more notes about SQL 
+
+Basically, pulling the goals back even further to just get the foundation of a music player in place.
+
 ## 2017-02-05
 
 Fixed a few bugs in leveldb indexing, but the more I read about SQLite the more I realize how this problem is a perfect fit for a relational database.  The only issue is the ability to replicate stats and edits across computers and the lack of conflict resolution.  SQLite isn't good for that, so that puts a serious limitation on making the entire SQLite database a 'secondary' view into the underlying metadata extracted from the files.  It would be cool to have stats synced across systems as well.  Syncing is a super hard problem.
