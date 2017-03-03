@@ -1,3 +1,10 @@
+## 2017-03-03
+
+Made a dependency graph today 
+
+<img width="698" alt="screen shot 2017-03-03 at 10 24 57 am" src="https://cloud.githubusercontent.com/assets/166301/23563485/aea11dea-fffb-11e6-815a-368d86551f48.png">
+
+
 ## 2017-02-16
 
 - Added some spectron tests
