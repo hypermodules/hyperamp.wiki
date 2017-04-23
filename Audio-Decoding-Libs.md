@@ -5,3 +5,5 @@
 - https://ffmpeg.org/
 - https://wiki.videolan.org/LibVLC/
 - https://github.com/RSATom/WebChimera.js
+- https://github.com/audiocogs/alac.js
+- https://github.com/audiocogs/aurora.js / https://github.com/audiocogs/aurora.js/blob/master/src/devices/webaudio.coffee
