@@ -1,2 +1,3 @@
 - http://id3.org
 - https://en.wikipedia.org/wiki/ID3
+- https://github.com/Borewit/music-metadata
