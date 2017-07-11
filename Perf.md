@@ -1,0 +1,2 @@
+- https://medium.com/outsystems-experts/how-to-achieve-60-fps-animations-with-css3-db7b98610108
+- https://github.com/yoshuawuyts/knowledge/blob/master/computers/browser/rendering.md#will-change
