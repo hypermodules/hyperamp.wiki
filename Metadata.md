@@ -1,6 +1,6 @@
 - http://id3.org
 - https://en.wikipedia.org/wiki/ID3
-
+- http://www.gigamonkeys.com/book/practical-an-id3-parser.html
 - https://github.com/43081j/id3
 - https://github.com/leetreveil/musicmetadata
 - https://github.com/borewit/music-metadata
