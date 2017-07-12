@@ -1,3 +1,7 @@
+## 2017-07-12
+
+Gave up on the wiki log.  TODO: do a dev blog somewhere.
+
 ## 2017-03-03
 
 Made a dependency graph today 
