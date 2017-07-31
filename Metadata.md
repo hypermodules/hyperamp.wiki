@@ -4,3 +4,4 @@
 - https://github.com/43081j/id3
 - https://github.com/leetreveil/musicmetadata
 - https://github.com/borewit/music-metadata
+- https://github.com/taglib/taglib/
