@@ -7,6 +7,10 @@
 - https://github.com/EragonJ/Kaku
 - https://github.com/Zhangdroid/Gokotta
 
+## Music servers
+
+- https://github.com/mycoboco/canary
+
 ## Misc
 
 - https://github.com/pfrazee/beaker
