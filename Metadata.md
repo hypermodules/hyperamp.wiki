@@ -5,3 +5,4 @@
 - https://github.com/leetreveil/musicmetadata
 - https://github.com/borewit/music-metadata
 - https://github.com/taglib/taglib/
+- https://github.com/sindresorhus/file-type
